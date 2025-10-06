@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+	
+<html>
+
+	<head>
+		<title>john</title>
+		<link rel="stylesheet" href ="styles.css">
+	</head>
+	<body>
+		<h1>my  experience as a hums student</h1>
+		<h4>john loo Leopoldo</h4>
+		<div><p>this is another sample text. help me!</p> My experience as a HUMSS Student As a HUMSS student diving in my experience was unexpected enlightening initially daunted by the tec-heavy environment , I discovered the power of digital tools is amplifying human experience. from crafting multi-media presentations to blend my passion for humanities with innovative digital solutions, pro that technology isn't just for STEM, but a powerful tools for every field.  <br>This is another sample. Click <a  href ="page2.html">here</a> to see my know fav music. Help me!</p>
+			<img src="jhonlou.png" height="200"></div>
+			<button onclick="tell
+ 
+	
+	 
